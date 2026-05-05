@@ -1,8 +1,26 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Vim Practice App
+
+A sleek, interactive web-based application designed to help you master Vim keybindings. Whether you're a beginner trying to learn the ropes or an advanced user looking to refine your muscle memory, this app provides a hands-on environment to practice and improve.
+
+## Features
+
+- **Interactive Vim Emulator**: A custom-built, React-based text editor that mimics core Vim behaviors (Normal mode, Insert mode, basic movements, and deletions).
+- **Interactive Exercises**: A gamified exercise system where you complete specific tasks using Vim keybindings before time runs out!
+- **Comprehensive Documentation**: A detailed, searchable index of Vim keybindings categorized by functionality, complete with interactive sandboxes to try them out.
+- **Light & Dark Mode**: Fully responsive theme support using Tailwind CSS, allowing you to practice comfortably in any lighting condition.
+- **Modern UI/UX**: Built with Next.js and Tailwind CSS, featuring smooth micro-animations, glassmorphism, and a polished VSCode-inspired editor aesthetic.
 
 ## Getting Started
 
-First, run the development server:
+First, ensure you have Node.js installed. Then, clone the repository and install the dependencies:
+
+```bash
+git clone https://github.com/GoyalVansh6/VIMPRAC.git
+cd vim-practice
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
@@ -16,21 +34,26 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+##  Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Framework**: [Next.js](https://nextjs.org/) (App Router)
+- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Theming**: [next-themes](https://github.com/pacocoursey/next-themes)
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+- `src/app/page.tsx`: The main landing page.
+- `src/app/exercises/`: The interactive exercises module.
+- `src/app/docs/`: The dynamic keybinding documentation and sandboxes.
+- `src/components/VimEditor.tsx`: The core React component powering the Vim emulation.
+- `src/hooks/useVim.ts`: The custom hook containing the logic for Vim modes, cursor movement, and text manipulation.
+- `src/data/`: Static data files containing the exercises and keybinding definitions.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Contributing
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/GoyalVansh6/VIMPRAC/issues) if you want to contribute.
 
-## Deploy on Vercel
+## License
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is open-source and available under the [MIT License](LICENSE).
